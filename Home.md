@@ -18,11 +18,11 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 3. Cool map (environment) - change when clearing map (Ex. Snow, Forest, Sea, etc.)
 
 ## Reference
-1. [Minesweeper][1]
+### [Minesweeper][1]
 * Download: 10M+
 * Overview: Classic minesweeper
 
-2. Save Cat (Minesweeper) [2]
+### Save Cat (Minesweeper) [2]
 * Download: 10K+
 * Overview:
 
@@ -45,3 +45,10 @@ Cartoon, square block
 ## Engine
 
 ## Tools
+
+# Content
+1. Gameplay
+2. Game elements
+3. Assets
+4. Screen UI Flow
+5. Monetization
