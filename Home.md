@@ -19,8 +19,28 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 
 ## Reference
 ### [Minesweeper][1]
-* Download: 10M+
-* Overview: Classic minesweeper
+
+**Download:** 10M+
+
+**Rating:** 4.47
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Classic minesweeper: mode with only one time bomb click (1 life/game) and mode with more bomb click (more life in a game)
+ * Score: Play time
+ * Hint: Watch an ad to get hint, all boom will be shown in a couple of seconds and then hide (Player need to remember them)
+ * Daily challenge: Complete daily challenge -> get medal for month when complete xxx days/month
+
+**Art style:** Classic minesweeper (ingame), flat app (menu scene)
+
+**Monetization:**
+* Ads: Hint, 
+* IAP: Vip packs (no ads, bonus games, repair broken streak - miss a daily challenge)
+
+**To-improve:**
+* Button back
+* Nothing happen when player failed
 
 ### Save Cat (Minesweeper) [2]
 * Download: 10K+
