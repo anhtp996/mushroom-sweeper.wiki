@@ -42,7 +42,7 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 * Button back
 * Nothing happen when player failed
 
-### Minesweeper for Android - Free Mines Landmine Game [2]
+### [Minesweeper for Android - Free Mines Landmine Game][2]
 
 **Download:** 1M+
 
@@ -65,7 +65,7 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 * Not full screen map (need to scroll)
 * Nothing happen when player failed
 
-### Minesweeper - The Clean One [3]
+### [Minesweeper - The Clean One][3]
 
 **Download:** 100K+
 
@@ -85,8 +85,7 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 * Ads: When player failed, open ranking layer 
 * IAP: Remove ads, more theme
 
-### 	
-Zombie Sweeper: Minesweeper Action Puzzle [4]
+### [Zombie Sweeper: Minesweeper Action Puzzle][4]
 
 **Download:** 100K+
 
@@ -106,7 +105,6 @@ Zombie Sweeper: Minesweeper Action Puzzle [4]
  * Quest:
  * Coins: Used to by energy
  * Clear map reward: Coin, energy
-
 
 **Art style:** 3D, zombie, cartoon
 
