@@ -42,11 +42,77 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 * Button back
 * Nothing happen when player failed
 
-### Save Cat (Minesweeper) [2]
-* Download: 10K+
-* Overview:
+### Minesweeper for Android - Free Mines Landmine Game [2]
 
-[1]: https://play.google.com/store/apps/details?id=Draziw.Button.Mines
+**Download:** 1M+
+
+**Rating:** 4.7
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Classic minesweeper gameplay
+ * Score: Play time
+ * Ranking: Global, player's country (by level: beginner, easy, intermediate, expert), enter player's name first time finish a game **(No login required)**
+ * Local high score
+
+**Art style:** Classic minesweeper (ingame), flat app (menu scene)
+
+**Monetization:**
+* Ads: When player failed, open ranking layer 
+
+**To-improve:**
+* Not full screen map (need to scroll)
+* Nothing happen when player failed
+
+### Minesweeper - The Clean One [3]
+
+**Download:** 100K+
+
+**Rating:** 4.4
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Classic minesweeper gameplay with level (easy, hard, ...)
+ * Score: Play time
+ * Ranking: Global, player's country (by level: beginner, easy, intermediate, expert), enter player's name first time finish a game **(No login required)**
+ * Local high score
+
+**Art style:** Flat, clean (can change color theme), cool animation(start game, end game)
+
+**Monetization:**
+* Ads: When player failed, open ranking layer 
+* IAP: Remove ads, more theme
+
+### 	
+Zombie Sweeper: Minesweeper Action Puzzle [4]
+
+**Download:** 100K+
+
+**Rating:** 4.2
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Find zombie in map (with minesweeper rule), deploy troop to kill zombie, kill all zombies -> clear map -> next level (chapter)
+ * Turn: Each game player have limit turn to open cell or summon troops (like turn in math 3)
+ * Has tutorial
+ * Shop: coins, energy, no ads
+ * Leaderboard
+ * Achievement
+ * Open chest
+ * Energy: Play a game will spent 1 energy (regen by time or buy with coins)
+ * Quest:
+ * Coins: Used to by energy
+ * Clear map reward: Coin, energy
+
+
+**Art style:** 3D, zombie, cartoon
+
+**Monetization:**
+* Ads: Get free energy, coins
+* IAP: Remove ads, buy coins, energy
 
 ## Target audience
 
@@ -72,3 +138,8 @@ Cartoon, square block
 3. Assets
 4. Screen UI Flow
 5. Monetization
+
+[1]: https://play.google.com/store/apps/details?id=Draziw.Button.Mines
+[2]: https://play.google.com/store/apps/details?id=com.panu
+[3]: https://play.google.com/store/apps/details?id=ee.dustland.android.minesweeper
+[4]: https://play.google.com/store/apps/details?id=com.arcgamestudio.zombiesweeper
