@@ -173,6 +173,16 @@ Cartoon, square block
 
 ## Monetization
 
+## Game modes
+1. Normal mode
+1. Endless mode
+2. Campaign - Leveling (by map size & bomb)
+
+## Features
+1. Leaderboard (for each mode)
+2. Control setting
+3. High score (for each mode)
+
 ## Platform target
 
 ## Engine
