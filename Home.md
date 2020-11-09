@@ -53,13 +53,13 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 **Gameplay & Features:**
  * Classic minesweeper gameplay
  * Score: Play time
- * Ranking: Global, player's country (by level: beginner, easy, intermediate, expert), enter player's name first time finish a game **(No login required)**
+ * Leaderboard: Global, player's country (by level: beginner, easy, intermediate, expert), enter player's name first time finish a game **(No login required)**
  * Local high score
 
 **Art style:** Classic minesweeper (ingame), flat app (menu scene)
 
 **Monetization:**
-* Ads: When player failed, open ranking layer 
+* Ads: When player failed, open Leaderboard
 
 **To-improve:**
 * Not full screen map (need to scroll)
