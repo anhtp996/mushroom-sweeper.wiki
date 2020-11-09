@@ -112,6 +112,55 @@ Minesweeper with endless mode (open new map when clear one) and cute character (
 * Ads: Get free energy, coins
 * IAP: Remove ads, buy coins, energy
 
+### [Minesweeper JAZZ][5]
+**Overview:** Minesweeper + Math3 (leveling, special effect, in-game items - boosters)
+**Download:** 10K+
+
+**Rating:** 4.4
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Overview: 
+ * Leveling with 3 star (like math3): Higher level bigger map size (when user clear a part of the map, it will fall down (like [Brick Puzzle][https://play.google.com/store/search?q=brick%20puzzle&c=apps])
+ * Cell with special effect (like math3)
+ * Features: Wheel, Chest (collect star to open)
+ * Boosters: Open a/some cell(s) or flag it (if it is a bomb)
+ * Life: Tap on bomb -> lose a life (life refill after 30min - like math3)
+ * Tap on bomb -> user can revive using coins
+ * Reward: Star, new level
+ * Leaderboard: Score by level
+ * Chest: Open chest to get coin or boosters, Chest can be obtained by using star
+ * Hint when idle
+ * Facebook login
+ * Tournament: score by star
+ * Wheel: Normal wheel (Reach level xxx to spin), Golden wheel (Pay to spin)
+
+**Art style:** cartoon
+
+**Monetization:**
+* Ads: Get free energy, coins
+* IAP: Remove ads, buy coins, energy
+
+### [Minesweeper GO - classic mines game][6]
+
+**Download:** 500K+
+
+**Rating:** 4.47
+
+**Revenue:** ???
+
+**Gameplay & Features:**
+ * Classic minesweeper
+ * Setting: Customize tap experiment
+ * Campaign: Leveling (clear map to unlock more level) - level is define by map size (and maybe No. bombs)
+
+**Art style:** Classic minesweeper (ingame), flat app (menu scene)
+
+**Monetization:**
+* Ads: Only in Menu (no ads when user play)
+* IAP: Vip packs (no ads, bonus games, repair broken streak - miss a daily challenge)
+
 ## Target audience
 
 ## Genre
@@ -141,3 +190,4 @@ Cartoon, square block
 [2]: https://play.google.com/store/apps/details?id=com.panu
 [3]: https://play.google.com/store/apps/details?id=ee.dustland.android.minesweeper
 [4]: https://play.google.com/store/apps/details?id=com.arcgamestudio.zombiesweeper
+[5]: https://play.google.com/store/apps/details?id=com.gs.msjazz
